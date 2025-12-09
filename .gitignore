@@ -1,0 +1,12 @@
+*.o
+*.out
+*.dat
+*.txt
+test_src/
+test_dest/
+attack_src/
+attack_dest/
+hugefile.dat
+config_*.txt
+output_log.txt
+.DS_Store
